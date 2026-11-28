@@ -1,0 +1,10 @@
+{
+  "portal_url": "https://wp.hit.edu.cn",
+  "ac_id": "27",
+  "wifi_ssid": "HIT-WLAN",
+  "wifi_interface": "WLAN",
+  "username": "",
+  "password": "",
+  "check_timeout": 8,
+  "retry_count": 3
+}

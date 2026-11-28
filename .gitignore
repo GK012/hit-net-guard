@@ -1,0 +1,8 @@
+# 严禁提交包含校园网学号和密码的本地配置文件及日志！
+config.json
+*.log
+*.log.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
